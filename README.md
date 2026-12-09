@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Vasilis%20Angelos%20Yfantis&fontSize=35&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%" />
-
 # Hi there, I'm Billys Yfantis 👋
 
 I am an undergraduate student at the **Department of Informatics and Telecommunications** at the **University of Thessaly (UTH)** in Greece. I am passionate about software engineering, problem-solving
