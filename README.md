@@ -8,7 +8,7 @@ I am an undergraduate student at the **Department of Informatics and Telecommuni
 - 🎓 **Education:** B.Sc. Student in Informatics and Telecommunications @ University of Thessaly (UTH)
 - 💻 **Currently Working On:** uni projects
 - 🌱 **Currently Learning:** Data Structures.
-- ⚡ **Fun Fact:** Huge videogames lover <3 
+- ⚡ **Fun Fact:** Huge videogames and music lover <3 
 
 ---
 
